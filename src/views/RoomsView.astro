@@ -96,7 +96,7 @@ const rooms = await getRooms(lang);
           <li class="service-pill" data-reveal>
             <Sticker icon={item.icon} index={i} size="2.25rem" />
             {item.title}
-            {item.extra && <span class="tag">{page.services.extra}</span>}
+            {item.extra && <span class="tag">{tr('services.extra')}</span>}
           </li>
         ))
       }

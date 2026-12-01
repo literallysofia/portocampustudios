@@ -9,6 +9,7 @@
 import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
+import { routeSlugs, type RouteKey } from './i18n';
 
 const localeFiles = (folder: string) => glob({ pattern: '*.md', base: `./src/content/${folder}` });
 
@@ -84,7 +85,7 @@ const services = defineCollection({
         icon: z.string(),
         title: z.string(),
         text: z.string(),
-        /** Paid on top of the rent (cleaning): the rooms page labels it */
+        /** Paid on top of the rent (electricity, cleaning): tagged "Extra" */
         extra: z.boolean().optional(),
       }),
     ),
@@ -132,8 +133,8 @@ const roomsPage = defineCollection({
     text: z.string(),
     /** Heading above each room's fold-out breakdown */
     featuresTitle: z.string(),
-    /** The services section after the rooms: heading, and the label for paid extras */
-    services: z.object({ eyebrow: z.string(), title: z.string(), text: z.string(), extra: z.string() }),
+    /** Heading of the services section after the rooms */
+    services: z.object({ eyebrow: z.string(), title: z.string(), text: z.string() }),
     contact: contactCard,
   }),
 });
@@ -157,6 +158,14 @@ const faq = defineCollection({
           z.object({
             question: z.string(),
             answer: z.string(),
+            /** Optional link after the answer, to a page of the site:
+                { label: Ver as habitações, to: room } */
+            link: z
+              .object({
+                label: z.string(),
+                to: z.enum(Object.keys(routeSlugs) as [RouteKey, ...RouteKey[]]),
+              })
+              .optional(),
             /** Shown in the home page FAQ teaser */
             featured: z.boolean().default(false),
           })

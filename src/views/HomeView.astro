@@ -12,7 +12,7 @@ import RoomCard from '../components/RoomCard.astro';
 import Map from '../components/Map.astro';
 import FaqList from '../components/FaqList.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { getLocaleEntry, getRooms } from '../lib/content';
+import { faqItemsWithLinks, getLocaleEntry, getRooms } from '../lib/content';
 import { path, t, type Locale } from '../i18n';
 
 interface Props {
@@ -127,7 +127,10 @@ const transportTeaser = location.transport.filter((item) => ['metro', 'bus', 'pl
           <li class="service" data-reveal>
             <Sticker icon={item.icon} index={i} />
             <div>
-              <h3 class="service__title">{item.title}</h3>
+              <h3 class="service__title">
+                {item.title}
+                {item.extra && <span class="tag">{tr('services.extra')}</span>}
+              </h3>
               <p class="service__text">{item.text}</p>
             </div>
           </li>
@@ -207,7 +210,7 @@ const transportTeaser = location.transport.filter((item) => ['metro', 'bus', 'pl
     </a>
   </header>
   <div data-reveal>
-    <FaqList items={featuredFaq} />
+    <FaqList items={faqItemsWithLinks(lang, featuredFaq)} />
   </div>
 </section>
 

@@ -51,6 +51,6 @@ faq:
 cta:
   image: ../../assets/photos/t4/dsc-1000.jpg
   imageAlt: Table detail with plates and flowers
-  title: Book your place
-  text: Send us a request by email or WhatsApp. We'll reply with availability and arrange a visit.
+  title: Want to live here?
+  text: Places go fast, but there are always changes at the end of each school year. Get in touch first, by email or WhatsApp.
 ---

@@ -30,7 +30,7 @@ intro:
 rooms:
   eyebrow: Habitações
   title: Escolhe o teu espaço
-  text: Estúdios com mezanine, um T0 e um T4 para quem prefere viver em grupo. Todos equipados e com acesso ao jardim.
+  text: Estúdios com mezanine, um T0 e um T4 para quem prefere viver em grupo. Todos mobilados e com acesso ao jardim.
 services:
   eyebrow: Serviços
   title: O que está incluído
@@ -51,6 +51,6 @@ faq:
 cta:
   image: ../../assets/photos/t4/dsc-1000.jpg
   imageAlt: Detalhe da mesa com pratos e flores
-  title: Reserva já o teu espaço
-  text: Envia-nos um pedido por email ou WhatsApp. Respondemos com disponibilidade e combinamos uma visita.
+  title: Queres morar cá?
+  text: As vagas esgotam depressa, mas há sempre mudanças no fim de cada ano letivo. Fala connosco primeiro, por email ou WhatsApp.
 ---

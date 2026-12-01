@@ -9,15 +9,15 @@ import { ui, type Locale } from '../i18n';
 
 export interface BookingDetails {
   room?: string;
-  checkIn?: string;
-  checkOut?: string;
+  /** School year, e.g. "2027/2028": homes are let for a full year, not by dates */
+  year?: string;
 }
 
-export function bookingMessage(lang: Locale, { room, checkIn, checkOut }: BookingDetails = {}): string {
+export function bookingMessage(lang: Locale, { room, year }: BookingDetails = {}): string {
   const strings = ui[lang];
   const lines: string[] = [strings['book.messageIntro']];
   if (room) lines.push(`${strings['book.messageRoom']}: ${room}`);
-  if (checkIn || checkOut) lines.push(`${strings['book.messageDates']}: ${checkIn || '?'} → ${checkOut || '?'}`);
+  if (year) lines.push(`${strings['book.messageYear']}: ${year}`);
   return lines.join('\n');
 }
 

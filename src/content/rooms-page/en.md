@@ -10,8 +10,7 @@ services:
   eyebrow: Services
   title: In every home
   text: Whichever one you pick, this comes with it.
-  extra: Extra
 contact:
   title: Got a favourite?
-  text: Ask us if it's free for your dates.
+  text: Ask us if there's a place for next school year.
 ---

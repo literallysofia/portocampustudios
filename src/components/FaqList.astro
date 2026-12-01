@@ -4,12 +4,13 @@
  * Accordion of questions built on native <details>, so it works and
  * stays accessible without JavaScript. With JS, opening and closing
  * glide (height + fade) instead of snapping, and the icon spins.
- * An item shows either an `answer` paragraph or a `list` of short lines.
+ * An item shows either an `answer` paragraph or a `list` of short lines,
+ * and optionally a `link` after the answer (e.g. to the rooms page).
  */
 import Icon from './Icon.astro';
 
 interface Props {
-  items: { question: string; answer?: string; list?: string[] }[];
+  items: { question: string; answer?: string; list?: string[]; link?: { label: string; href: string } }[];
 }
 
 const { items } = Astro.props;
@@ -27,6 +28,12 @@ const { items } = Astro.props;
         </summary>
         <div class="faq-item__body" data-faq-body>
           {item.answer && <p>{item.answer}</p>}
+          {item.link && (
+            <a class="text-link faq-item__link" href={item.link.href}>
+              {item.link.label}
+              <Icon name="arrow" size="1.1em" />
+            </a>
+          )}
           {item.list && (
             <ul class="faq-item__list">
               {item.list.map((line) => (

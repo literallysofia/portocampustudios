@@ -11,7 +11,8 @@ items:
     text: Included in the rent.
   - icon: bolt
     title: Electricity
-    text: Included in the rent.
+    text: Paid separately.
+    extra: true
   - icon: garden
     title: Garden with BBQ
     text: Shared outdoor space to unwind and hang out.

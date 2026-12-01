@@ -4,7 +4,7 @@ meta:
   description: Tudo o que precisas de saber antes de reservar no Porto Campus Studios, de requisitos e contratos às regras da casa.
 title: Perguntas
 accent: frequentes
-text: Não encontras o que procuras? Envia-nos uma mensagem e respondemos o mais depressa possível.
+text: As respostas rápidas às dúvidas mais comuns. Todos os detalhes e regras da casa são partilhados contigo antes de assinares o contrato.
 contact:
   title: Ainda tens dúvidas?
   text: Pergunta-nos o que quiseres por email ou WhatsApp.
@@ -12,14 +12,15 @@ groups:
   - id: applying
     title: Candidatura
     items:
-      - question: Que habitações têm disponíveis?
+      - question: Como são as habitações?
         answer: Temos quatro estúdios geminados com mezanine, um apartamento T0 e um T4 com quatro quartos.
+        link: { label: Ver as habitações, to: room }
         featured: true
       - question: Quem pode alugar?
-        answer: Durante o ano letivo, as habitações são exclusivamente para estudantes universitários, com estadia mínima de 10 meses. Em julho e agosto, recebemos qualquer pessoa que procure alojamento no Porto, com estadia mínima de uma semana.
+        answer: As habitações são exclusivamente para estudantes universitários, durante todo o ano letivo.
         featured: true
       - question: Como faço uma reserva?
-        answer: Envia-nos um pedido por email ou WhatsApp com a habitação e as datas que procuras. Se houver disponibilidade, ligamos-te para combinar uma visita e depois enviamos o contrato por email. Se não houver vaga, podes pedir para entrar na lista de espera.
+        answer: Fala connosco primeiro, por email ou WhatsApp, e diz-nos que habitação procuras. Mesmo quando está tudo ocupado, há sempre mudanças no fim de cada ano letivo. Se houver vaga, combinamos uma visita e depois enviamos o contrato por email.
         featured: true
       - question: Posso visitar antes de reservar?
         answer: Claro. Fala connosco e marcamos uma visita.
@@ -27,22 +28,22 @@ groups:
     title: Contrato e pagamentos
     items:
       - question: Quanto custa?
-        answer: O valor depende da habitação e das datas. Fala connosco para recebermos uma proposta atualizada. Água, TV por cabo e internet estão incluídas; a eletricidade é paga à parte.
+        answer: O valor depende da habitação e do ano letivo. Fala connosco e enviamos-te uma proposta atualizada. Água, TV por cabo e internet estão incluídas; a eletricidade é paga à parte.
         featured: true
-      - question: Que meses estão incluídos no contrato?
-        answer: Por defeito, os contratos são de 10 meses. Como cada faculdade tem o seu calendário, diz-nos que meses queres excluir; durante esses meses, a habitação fica livre.
+      - question: Qual é a duração do contrato?
+        answer: No mínimo, um ano letivo completo. Se quiseres ficar mais tempo, combinamos contigo.
       - question: A limpeza está incluída?
         answer: Não, mas podes pedir o serviço de limpeza por um valor adicional.
   - id: living
     title: Estadia e regras
     items:
       - question: As habitações estão equipadas?
-        answer: Sim, estão mobiladas e com kitchenette equipada. Para estadias de um ano letivo, traz a tua roupa de cama, toalhas e utensílios de cozinha. Em estadias de poucas semanas, não precisas de te preocupar.
+        answer: Sim, estão todas mobiladas e equipadas.
         featured: true
       - question: Quantas pessoas podem ficar em cada habitação?
-        answer: Os estúdios e o T0 foram pensados para uma pessoa. Em estadias até um mês podem ficar no máximo duas.
+        answer: Os estúdios e o T0 foram pensados para uma pessoa. O T4 tem quatro quartos, um para cada pessoa.
       - question: Posso receber visitas?
-        answer: Sim, adoramos convívio. Festas precisam de autorização e as visitas não podem ficar mais do que um fim de semana.
+        answer: "Sim, adoramos convívio. Pedimos só bom senso: respeita o descanso e o espaço de quem vive à tua volta."
       - question: É permitido fumar?
         answer: Não dentro das habitações. Só no exterior.
       - question: Posso pendurar coisas na parede?

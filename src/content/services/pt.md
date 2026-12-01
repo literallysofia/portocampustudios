@@ -11,7 +11,8 @@ items:
     text: Incluída na renda.
   - icon: bolt
     title: Eletricidade
-    text: Incluída na renda.
+    text: Paga à parte.
+    extra: true
   - icon: garden
     title: Jardim com BBQ
     text: Espaço exterior partilhado para relaxar e conviver.
